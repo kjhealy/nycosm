@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# nycosm <img src="man/figures/nycosm.png" align="right" width="360" alt="nycosm package hex logo">
+# nycosm <img src="man/figures/nycosm.png" align="right" width="224" alt="nycosm package hex logo">
 
 <!-- badges: start -->
 

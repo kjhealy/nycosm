@@ -15,7 +15,7 @@ knitr::opts_chunk$set(
 )
 ```
 
-# nycosm <img src="man/figures/nycosm.png" align="right" width="360" alt="nycosm package hex logo">
+# nycosm <img src="man/figures/nycosm.png" align="right" width="224" alt="nycosm package hex logo">
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/kjhealy/nycosm/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/kjhealy/nycosm/actions/workflows/R-CMD-check.yaml)
